@@ -46,13 +46,13 @@ How has Indonesia's estimated mangrove extent changed since 2000, how does its r
 
 ## Outputs
 
-- `reports/research_brief.html`: question, findings, methods, charts, and limitations.
-- `outputs/tables/indonesia_trend.csv`: annual focal estimates, source intervals, and calculated change.
-- `outputs/tables/peer_comparison.csv`: indexed country comparison.
-- `outputs/tables/scenario_assumptions.csv`: explicit annual-rate assumptions.
-- `outputs/tables/scenarios.csv`: conditional scenario paths.
-- `outputs/tables/key_results.csv`: unrounded headline calculations.
-- `data/processed/country_extent_tidy.csv`: source countries and years in tidy form.
+| Question | Files |
+|---|---|
+| How did Indonesia's mangrove extent change? | [Headline results](outputs/tables/key_results.csv) and [annual estimates and intervals](outputs/tables/indonesia_trend.csv) |
+| How does it compare with selected regional peers? | [Indexed peer comparison](outputs/tables/peer_comparison.csv) |
+| How sensitive are the 2035 values to annual rates? | [Rate assumptions](outputs/tables/scenario_assumptions.csv) and [conditional scenario paths](outputs/tables/scenarios.csv) |
+
+The analysis also generates `data/processed/country_extent_tidy.csv` with the reshaped source estimates and intervals.
 
 ## Source and attribution
 
