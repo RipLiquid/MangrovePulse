@@ -6,25 +6,17 @@ A reproducible R research pilot examining historical mangrove extent, regional c
 
 ![Indonesia mangrove extent with provider intervals](outputs/figures/01_indonesia_trend.png)
 
-## Run in VS Code
+## Run the Analysis
 
-Open this folder in VS Code, choose **Terminal > New Terminal**, and run:
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\run.ps1
-```
-
-This execution policy option applies only to the new PowerShell process. It does not change the machine's saved settings. The launcher uses Rscript from PATH or this computer's R 4.6.1 installation. Update the fallback path in `run.ps1` on a different computer.
-
-Alternatively, with Rscript on PATH:
+Open the repository in VS Code and run this from its terminal with Rscript on your PATH.
 
 ```powershell
 Rscript --vanilla scripts/02_country_analysis.R
 ```
 
-The only required package is `readxl`, installed into a project-local `.r-library` if needed. Tested with R 4.6.1 and readxl 1.6.0. The optional VS Code R extension helps with editing but is not needed to run the script.
+The script installs `readxl` in a project-local library and downloads the pinned workbook if needed. Windows users can also use [run.ps1](run.ps1) with their R installation.
 
-Open **reports/research_brief.html** in a browser. Keep reports and outputs together so its images load. `START_HERE.md` explains the deadline workflow and key methods to review.
+Open the [research brief](reports/research_brief.html) locally in a browser and keep the reports and outputs folders together so its figures load.
 
 ## Research question
 
